@@ -1,5 +1,5 @@
 {
-  "version": "2.8.2",
+  "version": "2.9.0",
   "fecha": "2026-12-19",
-  "novedades": "Dictado en Safari, iPhone e iPad: el botón 🎤 usa ahora el dictado del propio sistema (Fn dos veces en Mac, micrófono del teclado en iPhone/iPad), que funciona siempre y no bloquea la página. Incluye lo de la 2.8.1 y la 2.8.0."
+  "novedades": "Informe de acción tutorial en 🎓 Tutoría: recoge por evaluación todas las anotaciones sobre el grupo de cualquier módulo y las actividades del PAT del trimestre, con contacto con familias, atención a la diversidad y valoración; se descarga en Word. Todas las anotaciones sobre un alumno/a salen ahora siempre en su informe de seguimiento. La administración puede escribir las actividades del PAT y subir la plantilla de calidad del nuevo informe."
 }
