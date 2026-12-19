@@ -1,5 +1,5 @@
 {
-  "version": "2.8.1",
-  "fecha": "2026-12-18",
-  "novedades": "Dictado por voz más fiable: ya no se queda colgado si el micrófono se corta al empezar o falta el permiso (avisa y explica qué hacer), lo dictado en Tutoría y en Mejoras se guarda siempre, y en el móvil no repite frases. Incluye todo lo de la 2.8.0 (tutores e informe de la sesión de evaluación)."
+  "version": "2.8.2",
+  "fecha": "2026-12-19",
+  "novedades": "Dictado en Safari, iPhone e iPad: el botón 🎤 usa ahora el dictado del propio sistema (Fn dos veces en Mac, micrófono del teclado en iPhone/iPad), que funciona siempre y no bloquea la página. Incluye lo de la 2.8.1 y la 2.8.0."
 }
