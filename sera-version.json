@@ -1,5 +1,5 @@
 {
-  "version": "2.9.0",
-  "fecha": "2026-12-19",
-  "novedades": "Informe de acción tutorial en 🎓 Tutoría: recoge por evaluación todas las anotaciones sobre el grupo de cualquier módulo y las actividades del PAT del trimestre, con contacto con familias, atención a la diversidad y valoración; se descarga en Word. Todas las anotaciones sobre un alumno/a salen ahora siempre en su informe de seguimiento. La administración puede escribir las actividades del PAT y subir la plantilla de calidad del nuevo informe."
+  "version": "2.10.0",
+  "fecha": "2026-12-21",
+  "novedades": "Diario de tutoría: en 🎓 Tutoría → Acción tutorial, el tutor/a añade cada día lo que hace (sesión con el grupo, entrevista, familias, diversidad, coordinación) y cada entrada se guarda al momento y pasa sola al informe de su evaluación. Los dos informes de tutoría se guardan automáticamente mientras se escribe."
 }
